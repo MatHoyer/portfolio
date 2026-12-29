@@ -1,111 +1,98 @@
 {
   "metadata": {
-    "siteTitle": "Mathieu HOYER | API Développeur",
-    "siteDescription": "Portfolio de Mathieu HOYER, développeur backend — projets GitHub, compétences et contact.",
-    "ogDescription": "Portfolio développeur backend avec une interface inspirée de Swagger."
+    "siteTitle": "Mathieu Hoyer, développeur",
+    "siteDescription": "Je suis Mathieu Hoyer, développeur à Paris. Découvrez mes applis, des outils à héberger soi-même à la billetterie pour théâtres.",
+    "ogDescription": "Des outils à héberger soi-même et une billetterie pour théâtres, par un développeur à Paris."
   },
   "nav": {
-    "tagDeveloper": "Développeur",
-    "tagRepositories": "Dépôts",
-    "tagContact": "Contact",
-    "overview": "Vue d'ensemble",
-    "profile": "Profil",
-    "repositories": "Dépôts",
+    "label": "Navigation principale",
+    "about": "À propos",
     "contact": "Contact",
     "privacy": "Confidentialité",
-    "footerStatic": "Portfolio statique — aucun cookie de suivi",
-    "openMenu": "Ouvrir le menu de navigation",
-    "closeMenu": "Fermer le menu de navigation",
-    "bottomNav": "Navigation principale"
-  },
-  "locale": {
-    "label": "Langue",
-    "en": "Anglais",
-    "fr": "Français"
-  },
-  "theme": {
-    "label": "Thème",
-    "light": "Clair",
-    "dark": "Sombre",
-    "system": "Système"
-  },
-  "loader": {
-    "windowTitle": "bash — portfolio",
-    "statusConnecting": "connexion…",
-    "statusFetching": "récupération de la réponse…",
-    "statusParsing": "analyse du JSON…"
-  },
-  "common": {
-    "response200": "Réponse 200",
-    "subject": "subject",
-    "body": "body",
-    "stringPlaceholder": "string",
-    "fullJson": "· JSON complet"
+    "theme": "Basculer entre clair et sombre"
   },
   "home": {
-    "headline": "Développeur backend qui livre toute la stack.",
-    "pitch": "Je suis Mathieu, développeur backend chez <b>LinkByCar</b> à Paris. J'écris du Go et du TypeScript, je modélise les données dans Postgres, et je construis ma propre plateforme : <b>kipitiny</b>, un PaaS auto-hébergé en un seul binaire Go.",
-    "role": "développeur backend",
-    "featuredRepos": "Dépôts à la une",
-    "viewAllRepos": "GET /repos → voir les {count} dépôts"
+    "intro": "Je suis développeur à Paris. Je fabrique des applis dont j'ai envie de me servir, et une pour les théâtres."
   },
-  "profile": {
-    "metaTitle": "Profil",
-    "metaDescription": "Profil développeur — Mathieu HOYER",
-    "role": "Développeur backend",
-    "statRepos": "dépôts",
-    "statCommits": "commits sur 12 mois",
-    "statLanguages": "langages",
-    "languagesTitle": "Langages",
-    "languagesNote": "Volume de code sur mes dépôts, relatif à {top}."
+  "projects": {
+    "website": "Site",
+    "demo": "Démo",
+    "source": "Code source",
+    "pictureAlt": "Capture d'écran de {name}",
+    "kipitiny": {
+      "kind": "hébergement",
+      "tagline": "Votre serveur est fait pour vos applis.",
+      "description": "Fait tourner applis Docker et bases de données sur votre serveur, avec HTTPS, déploiements sans coupure et sauvegardes testées par restauration. Un petit binaire Go."
+    },
+    "kipitrek": {
+      "kind": "rando",
+      "tagline": "Toutes vos randos enregistrées, sur une seule carte.",
+      "description": "Importez les fichiers GPX de votre montre ou de votre téléphone, puis ouvrez une rando pour revoir la montée. Go, PostGIS et MapLibre."
+    },
+    "kipitfit": {
+      "kind": "muscu",
+      "tagline": "Chargez, soulevez, notez.",
+      "description": "Un carnet d'entraînement sur téléphone : routines, séries notées en direct avec minuteur de repos, records et fil d'amis. Go et SQLite."
+    },
+    "kipitchat": {
+      "kind": "chat",
+      "tagline": "Écrivez-le, ou venez le dire.",
+      "description": "Une messagerie pour communautés, avec salons textuels et vocaux et mentions envoyées sur le téléphone. Go et SQLite."
+    },
+    "kipitspend": {
+      "kind": "argent",
+      "tagline": "Où est passé l'argent, et qui doit combien à qui.",
+      "description": "Suit dépenses, budgets et imports bancaires, et règle les comptes entre amis. Go et SQLite."
+    },
+    "kipitshare": {
+      "kind": "fichiers",
+      "tagline": "Envoyez les 14 Go en un seul lien.",
+      "description": "Partagez de gros fichiers avec des gens sans compte : un lien, un mot de passe et une date de fin. Les envois reprennent là où ils se sont arrêtés. Go et SQLite."
+    },
+    "kipitid": {
+      "kind": "connexion",
+      "tagline": "Une seule connexion pour toutes vos applis.",
+      "description": "Un fournisseur OpenID Connect avec passkeys, plus les profils et les amis que partagent les autres applis. Go et SQLite."
+    },
+    "kipitidy": {
+      "kind": "kit UI",
+      "tagline": "Les composants dont ces applis sont faites.",
+      "description": "Un kit de composants React compacts sur shadcn/ui, avec son thème Tailwind, publié sur npm."
+    },
+    "showmiere": {
+      "kind": "théâtres",
+      "tagline": "Gérez votre salle et vendez vos places.",
+      "description": "Planning, guichet, équipes et billetterie en ligne pour les théâtres et autres salles de spectacle, sans frais par billet. React sur Cloudflare Workers."
+    }
   },
-  "repos": {
-    "metaTitle": "Dépôts",
-    "metaDescription": "Dépôts GitHub de Mathieu HOYER",
-    "title": "Projets",
-    "subtitle": "{count} dépôts, les plus étoilés d'abord.",
-    "filterLabel": "language",
-    "allLanguages": "Tous les langages",
-    "repoCount": "{count, plural, one {# dépôt} other {# dépôts}}",
-    "noReposForLanguage": "Aucun dépôt pour ce langage.",
-    "backToAll": "← GET /repos (tous)",
-    "metaByLanguageTitle": "Dépôts — {language}",
-    "metaByLanguageDescription": "Dépôts utilisant {language}"
-  },
-  "repo": {
-    "metaDescription": "Dépôt {name} — Mathieu HOYER",
-    "openOnGitHub": "Ouvrir sur GitHub",
-    "backToRepos": "← GET /repos",
-    "statStars": "étoiles",
-    "statForks": "forks",
-    "statLanguages": "langages",
-    "languagesTitle": "Langages"
+  "about": {
+    "title": "À propos",
+    "metaDescription": "À propos de Mathieu Hoyer, développeur à Paris",
+    "work": "Je suis développeur à Paris. Je construis tout de bout en bout : l'interface en React, l'API en Go ou en TypeScript, la base de données et le serveur qui fait tourner le tout.",
+    "school": "Je suis passé par 42, où j'ai commencé par réécrire printf en C et fini par monter des sites de streaming et des clusters Kubernetes.",
+    "kipit": "Sur mon temps libre, je fais <lab>kipit labs</lab> : des applis open source à héberger soi-même. Je construis chacune parce que j'ai envie de m'en servir, et j'essaie de les garder assez légères pour un petit serveur.",
+    "showmiere": "Je fais aussi <show>Showmière</show>, qui aide les théâtres à planifier leur saison et à vendre leurs places.",
+    "contact": "M'écrire"
   },
   "contact": {
-    "metaTitle": "Contact",
-    "metaDescription": "Contacter Mathieu HOYER",
-    "intro": "Écrivez votre message ici : il s'ouvre dans votre messagerie, prêt à envoyer. Rien n'est envoyé depuis ce site.",
-    "orEmail": "Ou écrivez-moi directement",
-    "title": "Me contacter",
-    "submit": "Ouvrir dans la messagerie"
+    "title": "M'écrire",
+    "metaDescription": "Contacter Mathieu Hoyer",
+    "intro": "Pour un projet ou une des applis. En français ou en anglais.",
+    "copy": "Copier l'adresse",
+    "copied": "Adresse copiée",
+    "copyFailed": "Copie impossible, sélectionnez-la ci-dessus"
   },
   "privacy": {
-    "metaTitle": "Confidentialité",
-    "metaDescription": "Politique de confidentialité du portfolio mathoyer",
     "title": "Confidentialité",
-    "intro": "Ce site est un portfolio statique. Il n'exécute pas de serveur applicatif, ne pose pas de cookies de suivi et ne collecte pas les soumissions de formulaire côté backend.",
-    "hosting": "Fichiers statiques servis depuis une image conteneur. Pas d'exécution serveur.",
-    "analytics": "Aucun. Pas de cookies, pas de traceurs.",
-    "githubData": "Profil et dépôts publics récupérés au build via l'API GitHub",
-    "contactValue": "Le formulaire ouvre votre client mail ; rien n'est envoyé à ce site",
-    "retention": "Contenu rafraîchi à chaque déploiement depuis les données GitHub publiques",
-    "githubNote": "GitHub peut traiter des requêtes lors du build du site (CI) ou lorsque vous visitez des dépôts sur github.com. Voir",
-    "githubLink": "la déclaration de confidentialité de GitHub",
+    "metaDescription": "Politique de confidentialité du portfolio de Mathieu Hoyer",
+    "intro": "Ce site est un ensemble de fichiers statiques. Il ne pose aucun cookie et n'a aucun traceur. Votre navigateur retient seulement si vous avez choisi clair ou sombre.",
+    "contact": "Les liens de contact ouvrent votre propre messagerie. Rien de ce que vous écrivez ne passe par ce site.",
+    "links": "Les liens vers les projets, LinkedIn, GitHub et npm mènent à d'autres sites, qui ont leurs propres règles.",
     "questions": "Questions :"
   },
   "notFound": {
-    "title": "404 — Introuvable",
-    "description": "L'endpoint demandé n'existe pas.",
-    "home": "GET / → retour à l'accueil"
+    "title": "Page introuvable",
+    "description": "Cette page n'existe pas, ou elle a été déplacée.",
+    "home": "Voir les projets"
   }
 }

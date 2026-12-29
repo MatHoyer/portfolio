@@ -1,111 +1,98 @@
 {
   "metadata": {
-    "siteTitle": "Mathieu HOYER | Developer API",
-    "siteDescription": "Mathieu HOYER — backend developer portfolio with GitHub projects, skills, and contact.",
-    "ogDescription": "Backend developer portfolio with a Swagger-inspired UI."
+    "siteTitle": "Mathieu Hoyer, developer",
+    "siteDescription": "I'm Mathieu Hoyer, a developer in Paris. See the apps I build, from self-hosted tools to ticketing for theaters.",
+    "ogDescription": "Self-hosted tools and theater ticketing, by a developer in Paris."
   },
   "nav": {
-    "tagDeveloper": "Developer",
-    "tagRepositories": "Repositories",
-    "tagContact": "Contact",
-    "overview": "Overview",
-    "profile": "Profile",
-    "repositories": "Repositories",
+    "label": "Main navigation",
+    "about": "About",
     "contact": "Contact",
     "privacy": "Privacy",
-    "footerStatic": "Static portfolio — no tracking cookies",
-    "openMenu": "Open navigation menu",
-    "closeMenu": "Close navigation menu",
-    "bottomNav": "Main navigation"
-  },
-  "locale": {
-    "label": "Language",
-    "en": "English",
-    "fr": "French"
-  },
-  "theme": {
-    "label": "Theme",
-    "light": "Light",
-    "dark": "Dark",
-    "system": "System"
-  },
-  "loader": {
-    "windowTitle": "bash — portfolio",
-    "statusConnecting": "connecting…",
-    "statusFetching": "fetching response…",
-    "statusParsing": "parsing JSON…"
-  },
-  "common": {
-    "response200": "Response 200",
-    "subject": "subject",
-    "body": "body",
-    "stringPlaceholder": "string",
-    "fullJson": "· full JSON"
+    "theme": "Switch between light and dark"
   },
   "home": {
-    "headline": "Backend developer who ships the whole stack.",
-    "pitch": "I'm Mathieu, backend developer at <b>LinkByCar</b> in Paris. I write Go and TypeScript, model data in Postgres, and build my own platform: <b>kipitiny</b>, a self-hosted PaaS in a single Go binary.",
-    "role": "backend developer",
-    "featuredRepos": "Featured repositories",
-    "viewAllRepos": "GET /repos → view all {count} repositories"
+    "intro": "I'm a developer in Paris. I make apps I want to use myself, and one for theaters."
   },
-  "profile": {
-    "metaTitle": "Profile",
-    "metaDescription": "Developer profile — Mathieu HOYER",
-    "role": "Backend developer",
-    "statRepos": "repositories",
-    "statCommits": "commits, last 12 months",
-    "statLanguages": "languages",
-    "languagesTitle": "Languages",
-    "languagesNote": "Code volume across my repositories, relative to {top}."
+  "projects": {
+    "website": "Website",
+    "demo": "Live demo",
+    "source": "Source",
+    "pictureAlt": "Screenshot of {name}",
+    "kipitiny": {
+      "kind": "hosting",
+      "tagline": "Your server is for your apps.",
+      "description": "Runs Docker apps and databases on your own server, with HTTPS, deploys without downtime and backups that are tested by restoring them. One small Go binary."
+    },
+    "kipitrek": {
+      "kind": "hikes",
+      "tagline": "Every hike you've recorded, on one map.",
+      "description": "Import the GPX files from your watch or phone, then open a hike to see how the climb went. Go, PostGIS and MapLibre."
+    },
+    "kipitfit": {
+      "kind": "workouts",
+      "tagline": "Load it, lift it, log it.",
+      "description": "A workout tracker for your phone: routines, live set logging with a rest timer, records and a friends' feed. Go and SQLite."
+    },
+    "kipitchat": {
+      "kind": "chat",
+      "tagline": "Type it, or come and say it.",
+      "description": "Chat for communities, with text and voice channels and mentions pushed to your phone. Go and SQLite."
+    },
+    "kipitspend": {
+      "kind": "money",
+      "tagline": "Where the money went, and who owes whom.",
+      "description": "Tracks spending, budgets and bank imports, and settles shared costs between friends. Go and SQLite."
+    },
+    "kipitshare": {
+      "kind": "files",
+      "tagline": "Send all 14 GB of it as one link.",
+      "description": "Share big files with people who have no account: a link, a password and an end date. Uploads resume where they stopped. Go and SQLite."
+    },
+    "kipitid": {
+      "kind": "sign-in",
+      "tagline": "Sign in once, for all your apps.",
+      "description": "An OpenID Connect provider with passkeys, plus the profiles and friends the other apps share. Go and SQLite."
+    },
+    "kipitidy": {
+      "kind": "UI kit",
+      "tagline": "The components these apps are built with.",
+      "description": "A kit of compact React components on shadcn/ui, with its Tailwind theme, published on npm."
+    },
+    "showmiere": {
+      "kind": "theaters",
+      "tagline": "Run your venue and sell your seats.",
+      "description": "Planning, box office, crews and online ticketing for theaters and other live venues, with no fee per ticket. React on Cloudflare Workers."
+    }
   },
-  "repos": {
-    "metaTitle": "Repositories",
-    "metaDescription": "GitHub repositories by Mathieu HOYER",
-    "title": "Projects",
-    "subtitle": "{count} repositories, most starred first.",
-    "filterLabel": "language",
-    "allLanguages": "All languages",
-    "repoCount": "{count, plural, one {# repository} other {# repositories}}",
-    "noReposForLanguage": "No repositories for this language.",
-    "backToAll": "← GET /repos (all)",
-    "metaByLanguageTitle": "Repos — {language}",
-    "metaByLanguageDescription": "Repositories using {language}"
-  },
-  "repo": {
-    "metaDescription": "Repository {name} — Mathieu HOYER",
-    "openOnGitHub": "Open on GitHub",
-    "backToRepos": "← GET /repos",
-    "statStars": "stars",
-    "statForks": "forks",
-    "statLanguages": "languages",
-    "languagesTitle": "Languages"
+  "about": {
+    "title": "About",
+    "metaDescription": "About Mathieu Hoyer, developer in Paris",
+    "work": "I'm a developer in Paris. I build the whole thing: the interface in React, the API in Go or TypeScript, the database, and the server it all runs on.",
+    "school": "I went through 42, where I started by rewriting printf in C and ended up building streaming sites and Kubernetes clusters.",
+    "kipit": "On my own time I make <lab>kipit labs</lab>: open source apps you host yourself. I build each one because I want to use it, and I try to keep them small enough to run on a cheap server.",
+    "showmiere": "I also make <show>Showmière</show>, which helps theaters plan their season and sell their seats.",
+    "contact": "Write to me"
   },
   "contact": {
-    "metaTitle": "Contact",
-    "metaDescription": "Contact Mathieu HOYER",
-    "intro": "Write your message here and it opens in your mail app, ready to send. Nothing is sent from this site.",
-    "orEmail": "Or email me directly",
-    "title": "Get in touch",
-    "submit": "Open in mail app"
+    "title": "Write to me",
+    "metaDescription": "Contact Mathieu Hoyer",
+    "intro": "About a project or one of the apps. English and French both work.",
+    "copy": "Copy address",
+    "copied": "Address copied",
+    "copyFailed": "Couldn't copy, select it above"
   },
   "privacy": {
-    "metaTitle": "Privacy",
-    "metaDescription": "Privacy policy for mathoyer portfolio",
     "title": "Privacy",
-    "intro": "This site is a static portfolio. It does not run application servers, does not set tracking cookies, and does not collect form submissions on a backend.",
-    "hosting": "Static files served from a container image. No server-side runtime.",
-    "analytics": "None. No cookies, no trackers.",
-    "githubData": "Public profile/repos fetched at build time via GitHub API",
-    "contactValue": "Form opens your email client; nothing is sent to this site",
-    "retention": "Content refreshed on each deploy from public GitHub data",
-    "githubNote": "GitHub may process requests when the site is built (CI) or when you visit linked repositories on github.com. See",
-    "githubLink": "GitHub's privacy statement",
+    "metaDescription": "Privacy policy of Mathieu Hoyer's portfolio",
+    "intro": "This site is a set of static files. It sets no cookies and has no trackers. Your browser only remembers whether you chose light or dark.",
+    "contact": "Contact links open your own mail app. Nothing you write goes through this site.",
+    "links": "Links to projects, LinkedIn, GitHub and npm lead to other sites, which have their own policies.",
     "questions": "Questions:"
   },
   "notFound": {
-    "title": "404 — Not Found",
-    "description": "The requested endpoint does not exist.",
-    "home": "GET / → return home"
+    "title": "Page not found",
+    "description": "This page doesn't exist, or it has moved.",
+    "home": "See the projects"
   }
 }

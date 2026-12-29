@@ -1,12 +1,14 @@
 # Portfolio
 
-Mathieu HOYER — backend developer portfolio with a Swagger-inspired UI.
+Portfolio of Mathieu Hoyer, developer: the kipit labs projects and Showmière, each colouring the page.
+
+Projects are listed in `src/lib/projects.ts`, their texts in `messages/*.json` and their pictures in `public/projects/`.
 
 ## Stack
 
 - Next.js 16 (static export)
 - React 19 + TypeScript
-- Tailwind CSS 4 + shadcn/ui
+- Tailwind CSS 4
 - pnpm
 - Docker + GitHub Actions → GHCR
 
@@ -14,15 +16,13 @@ Mathieu HOYER — backend developer portfolio with a Swagger-inspired UI.
 
 ```bash
 pnpm install
-cp .env.example .env.local
-# Add your GitHub token to .env.local
 pnpm dev
 ```
 
 ## Build
 
 ```bash
-GITHUB_TOKEN=ghp_xxx pnpm build
+pnpm build
 ```
 
 Static output is written to `out/`.
@@ -30,14 +30,10 @@ Static output is written to `out/`.
 ## Docker
 
 ```bash
-GITHUB_TOKEN=ghp_xxx docker compose up --build
+docker compose up --build
 ```
 
 Serves on http://localhost:8080
-
-## Security
-
-If a GitHub token was ever committed to this repository, **revoke it immediately** in GitHub → Settings → Developer settings → Personal access tokens, then create a new token and use it only via `GITHUB_TOKEN` environment variable.
 
 ## GHCR
 
@@ -52,9 +48,7 @@ Secrets are loaded from **Proton Pass** ([`gizmodlabs/load-secrets-proton-pass`]
 
 | Source | Name | Workflow env |
 |--------|------|----------------|
-| Proton `Github` / `GH_PUBLIC_REPO_PAT` | secret | `GH_PAT` (Docker build / GitHub API) |
 | Proton `Portfolio` / `NEXT_PUBLIC_SITE_URL` | secret | Canonical URL for hreflang metadata |
-| Proton `Portfolio` / `EMAIL` | secret | Contact email fallback at Docker build |
 | Proton `Dokploy` / `DEPLOY_API_URL` | secret | Dokploy API URL |
 | Proton `Dokploy` / `PORTFOLIO_APPLICATION_ID` | secret | Compose application ID |
 | Proton `Dokploy` / `DEPLOY_TOKEN` | secret | API key (`x-api-key`) |
@@ -64,8 +58,6 @@ Proton field names are **case-sensitive** — must match the item in Pass exactl
 `GITHUB_TOKEN` (auto) is still used for GHCR login and weekly tag pushes.
 
 Create a GitHub **environment** named `dokploy` (Settings → Environments) if you use protection rules; deploy runs in that environment after each tag build.
-
-For local/Docker builds, set `GITHUB_TOKEN` and `EMAIL` in `.env` (same PAT scopes as `GH_PAT` for the token).
 
 ### Weekly refresh
 
