@@ -38,8 +38,7 @@ if (out(`git rev-list HEAD..origin/${branch} --count`) !== "0") {
 
 const pkg = JSON.parse(readFileSync(PKG, "utf8"));
 
-// The weekly cron tags without touching package.json, so the latest tag can be
-// ahead of it. Bump from whichever is higher.
+// A tag pushed by hand can be ahead of package.json. Bump from whichever is higher.
 const latestTag = out("git tag -l --sort=-v:refname")
   .split("\n")
   .find((t) => /^\d+\.\d+\.\d+$/.test(t));
