@@ -44,16 +44,24 @@ export function ProjectList() {
             style={toneOf(project) as CSSProperties}
             className="tone bg-ground px-5 py-12 text-ink sm:px-10 wide:bg-transparent wide:p-0 wide:text-inherit"
           >
-            <h2 className="text-[clamp(3rem,16vw,7rem)] leading-none font-bold tracking-[-0.045em] wide:text-[clamp(2.25rem,min(6.2vw,(100dvh-16.25rem)/9.9),7rem)]">
+            <h2 className="text-[clamp(3rem,16vw,7rem)] leading-none font-bold tracking-[-0.045em] wide:text-[clamp(2.25rem,min(5.6vw,(100dvh-16.25rem)/9.9),7rem)]">
               <a
                 href={links[0].href}
                 target="_blank"
                 rel="noopener noreferrer"
                 onPointerEnter={() => setActive(i)}
                 onFocus={() => setActive(i)}
-                className="inline-flex items-baseline gap-x-4 pb-[0.08em]"
+                className="inline-flex items-baseline gap-x-[0.22em] pb-[0.08em]"
               >
-                <span className={`transition-opacity ${isActive ? "" : "wide:opacity-65"}`}>{name}</span>
+                {/* eslint-disable-next-line @next/next/no-img-element -- static export, no image optimizer */}
+                <img
+                  src={`/logos/${id}.svg`}
+                  alt=""
+                  width={24}
+                  height={24}
+                  className="size-[0.7em] translate-y-[0.06em]"
+                />
+                <span className={`transition-opacity ${isActive ? "" : "wide:opacity-75"}`}>{name}</span>
                 <span className="hidden text-xl font-normal tracking-normal wide:inline">
                   {t(`${id}.kind`)}
                 </span>
